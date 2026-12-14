@@ -7,8 +7,8 @@
         {
           "productVersion": "1.26",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:9b42088e5e33b591c3c3b49570c974c9e43aacdb944f41469ae7e1806c289c66",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:70697257a471421542080624bea4e6b25819ac942d3116d955583bbea586d409",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1-azurelinux3.0",
               "1.26-azurelinux3.0",
@@ -23,12 +23,12 @@
               "simpleTags": [
                 "1.26.12-1-azurelinux3.0-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:e3cb6111a440b9752ac81baa2e8661741432636d200176a48a457e856438e093",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:d0364d7a968b9f88631fd0c84b007339d9598b5fcdb2e9bfda0a8c898f7ba742",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:7f344049fef1e75e349e4b6de6a8617d423cc025bf1467c951470c0d13d9b72c",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-09T10:16:47.7892434Z",
+              "created": "2026-12-14T10:17:30.6373349Z",
               "commitUrl": "https://github.com/microsoft/go/blob/b0a4604cf1e0a996da89acead45be9f3397102f0/src/microsoft/1.26/azurelinux3.0/Dockerfile",
               "layers": [
                 {
@@ -36,7 +36,7 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:eaf518faea8a5d4b9c3080a3c2a51f0deb32dd285dae09898530fac3a3230bb4",
+                  "digest": "sha256:0a89dc8e8ecf56f1de1a7d083ccaaccc8644114673d167c2d5fb3ec267d0a2a3",
                   "size": 143
                 },
                 {
@@ -44,12 +44,12 @@
                   "size": 85795257
                 },
                 {
-                  "digest": "sha256:3b41bb1b3247d6cc52d1960316193b4d143b3f8a702ea13dddb3768594c676a6",
-                  "size": 180808298
+                  "digest": "sha256:aadc062ca40d983c2797802b8aa6d44f128185c8f3d44a4fe4d7dbc9f66ef66d",
+                  "size": 180717259
                 },
                 {
-                  "digest": "sha256:1434277d396fa8de55fb201c59c4928d68dba41ed01d1b8e7424d8e68614be1a",
-                  "size": 33056584
+                  "digest": "sha256:85be780d74573d4ab859afe80d492f3c35614ce540cbad3047f60966f54063ef",
+                  "size": 33056322
                 }
               ]
             },
@@ -58,12 +58,12 @@
               "simpleTags": [
                 "1.26.12-1-azurelinux3.0-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:b8a8e684d40c79427a589345cd7c46126b239015a8c265f29484d60089b9141b",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:d0364d7a968b9f88631fd0c84b007339d9598b5fcdb2e9bfda0a8c898f7ba742",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:eed0759975a51ea43747152aae491b156a6b7ce08f38be997c57d3adb00a1c97",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "arm64",
-              "created": "2026-12-09T10:14:24.9372114Z",
+              "created": "2026-12-14T10:17:59.7793237Z",
               "commitUrl": "https://github.com/microsoft/go/blob/b0a4604cf1e0a996da89acead45be9f3397102f0/src/microsoft/1.26/azurelinux3.0/Dockerfile",
               "layers": [
                 {
@@ -71,7 +71,7 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:398c60427a614250b9598a1da5a64baa10e4640bf89720abd63285c364ff9247",
+                  "digest": "sha256:2f9afc1a18444b91c1cedb6f1c5bc95219fc70465dbb46e9cc161d75e5d4afd5",
                   "size": 142
                 },
                 {
@@ -79,12 +79,12 @@
                   "size": 80852908
                 },
                 {
-                  "digest": "sha256:411adf1fbde8d89efd382401d3ea47787359192c25c4ed2504416f5582297b4f",
-                  "size": 173085454
+                  "digest": "sha256:68d620aecc88d26e6c61c8f282f7863248db01939040169d349ac9645153c3fa",
+                  "size": 172898318
                 },
                 {
-                  "digest": "sha256:6f8408adfce2f56b5c72efec622c2d38e6987383d65b1c751df24e33294cedfd",
-                  "size": 30806488
+                  "digest": "sha256:dc0bea02b59541b94a963b014a14aab8ee9652a22b28b47c0287eae06290c9df",
+                  "size": 30805742
                 }
               ]
             }
@@ -93,8 +93,8 @@
         {
           "productVersion": "1.26",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:e54d93f16133d1d4faafd0ab86d077de8b0493d90e3bf0162ae082e6fc688128",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:432952e16c1331010ef41a126b30976b3255976e5b77e0f66962cff1c19fa44a",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1",
               "1-bookworm",
@@ -114,12 +114,12 @@
               "simpleTags": [
                 "1.26.12-1-bookworm-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:05584b2540de43ac0d601d3bab9234c1af4cda2fcd478d30b9a23fc2e4a26bd5",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:dd8934263c89b3d2fa203b0eb941672577055bfa687e56cd7ababc41a90519a3",
               "baseImageDigest": "mcr.microsoft.com/mirror/docker/library/buildpack-deps@sha256:d53764b18bfc089bf80ad00cb0312a7bcbd13a208d39f03070fc4bc88518fd20",
               "osType": "Linux",
               "osVersion": "bookworm",
               "architecture": "amd64",
-              "created": "2026-12-09T10:18:42.508437Z",
+              "created": "2026-12-14T10:18:12.5626446Z",
               "commitUrl": "https://github.com/microsoft/go/blob/b0a4604cf1e0a996da89acead45be9f3397102f0/src/microsoft/1.26/bookworm/Dockerfile",
               "layers": [
                 {
@@ -127,7 +127,7 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:ac71478b33a1c6a23f8df5f0969a59c028b4d9f7b1b9844e2768f2f80bd4a4a0",
+                  "digest": "sha256:24002991d02aa09c29c5860fe9e4eb0cc14d8b053f9edd83667bc6fbc2a0008a",
                   "size": 143
                 },
                 {
@@ -135,12 +135,12 @@
                   "size": 85795257
                 },
                 {
-                  "digest": "sha256:0cdef888a47b921345d09c7af4f5b434347b096e958beeca3480be01183e5d85",
-                  "size": 191706319
+                  "digest": "sha256:1be317315cb2f82499108cec77b7c5e0e7e976f2eade44df540cd1e73881787a",
+                  "size": 191706240
                 },
                 {
-                  "digest": "sha256:cbaabe628e647d2f63b1eb9dc98a7f6560063f4b11b001581259afad0442eb88",
-                  "size": 329053
+                  "digest": "sha256:b3f907c9dc81639750fb461244c6ffd80383aa633e9ca74ade6cec60afb41f8f",
+                  "size": 329051
                 },
                 {
                   "digest": "sha256:2ebee19599bb8467fb34fa13554d9d7a5f26be39115b8e6f74465e5e7c905942",
@@ -161,12 +161,12 @@
               "simpleTags": [
                 "1.26.12-1-bookworm-arm32v7"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:26e23b4056fbc4ca42e017fdc1ea74eef9a147ae8efc429ed455a38eeca49d3c",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:1aef2cc3cf3ef58cfb5938e2dd61e30060c249794e041d88add6089462f261cb",
               "baseImageDigest": "mcr.microsoft.com/mirror/docker/library/buildpack-deps@sha256:d53764b18bfc089bf80ad00cb0312a7bcbd13a208d39f03070fc4bc88518fd20",
               "osType": "Linux",
               "osVersion": "bookworm",
               "architecture": "arm32",
-              "created": "2026-12-09T10:14:59.5807076Z",
+              "created": "2026-12-14T10:18:41.645126Z",
               "commitUrl": "https://github.com/microsoft/go/blob/b0a4604cf1e0a996da89acead45be9f3397102f0/src/microsoft/1.26/bookworm/Dockerfile",
               "layers": [
                 {
@@ -174,7 +174,7 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:a2dc2dfa59814a18032eb37ff5d6bfa8fa60c62d7859ef041e0a02836cdea627",
+                  "digest": "sha256:752ae29cc45b9ffe612d76526649ecec2cefb3491d56f0fa1cd63434d7139024",
                   "size": 142
                 },
                 {
@@ -182,12 +182,12 @@
                   "size": 83928326
                 },
                 {
-                  "digest": "sha256:863dc0352daf88bf97d52df3937db44a60975fb9dd7c369605f4bd23d3225f1d",
-                  "size": 155125069
+                  "digest": "sha256:a48c592aae6d7b1df6cb2c6c613228d0c6af362ea14324195a66b37716a1766d",
+                  "size": 155125230
                 },
                 {
-                  "digest": "sha256:b8b735a5fd863e5754dd9bcaeac3d6e68d7a6754e45a4617f9e85374639307b9",
-                  "size": 328971
+                  "digest": "sha256:1a3d17ffce6d4284fa2fb21cef6fc18d171fee059d6425276a58c42a2865a5af",
+                  "size": 329047
                 },
                 {
                   "digest": "sha256:48471654120dc0d60b4dc1c33a7d658cbab567dcddd333e0e663d0f192976946",
@@ -208,12 +208,12 @@
               "simpleTags": [
                 "1.26.12-1-bookworm-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:fb740fbe6bbe13d2f95a773be2bbf297849dced79bcbb838209bdeaaa9dc7354",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:d27b0339bafba987a80782bfa7665b10208990c49ba650be72a49ae9b8a9a9c1",
               "baseImageDigest": "mcr.microsoft.com/mirror/docker/library/buildpack-deps@sha256:d53764b18bfc089bf80ad00cb0312a7bcbd13a208d39f03070fc4bc88518fd20",
               "osType": "Linux",
               "osVersion": "bookworm",
               "architecture": "arm64",
-              "created": "2026-12-09T10:18:32.6393146Z",
+              "created": "2026-12-14T10:18:50.265082Z",
               "commitUrl": "https://github.com/microsoft/go/blob/b0a4604cf1e0a996da89acead45be9f3397102f0/src/microsoft/1.26/bookworm/Dockerfile",
               "layers": [
                 {
@@ -221,7 +221,7 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:b2fe4e450d86444edc9903182c0082a4c81c5701a25b773437c151c3cb99ac4e",
+                  "digest": "sha256:eaabfa207bd5085aa46d8d9a0cdf5105667793ae15b7e1fa530ccca194812484",
                   "size": 142
                 },
                 {
@@ -229,12 +229,12 @@
                   "size": 80852908
                 },
                 {
-                  "digest": "sha256:af2acaaf0ef6e1cbc0bb60fc52db3a8563c1827e881d9a1d89155cbd07d0b411",
-                  "size": 184493140
+                  "digest": "sha256:040120ec32d395d84e14a7438dac29172e96df7f116a4a912e2c4913511ab84e",
+                  "size": 184493208
                 },
                 {
-                  "digest": "sha256:91c479132d6df3ee889f505e9d8806bf4ff6b6c6cbd4f033aad3a2496801a260",
-                  "size": 329019
+                  "digest": "sha256:aa6e4a409681a7cd57a983484bdcb482fcbb707ac2e971a8c8d496d64b1ce4bf",
+                  "size": 329049
                 },
                 {
                   "digest": "sha256:a97d72c9bc1ded9e82ea9e4013955b9bda5b50cfa9194a6f781779c062b50809",
@@ -255,8 +255,8 @@
         {
           "productVersion": "1.26",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:8a22198de72f8d23a1d99e16a50beeea99e2620c570cc351a4aef01e778e0347",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:7f72d04dda7bdaa277625434cc79f6c1a98e5d5dfc8d8f9f4f64c37632fa9a2f",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1-nanoserver-ltsc2022",
               "1.26-nanoserver-ltsc2022",
@@ -271,53 +271,53 @@
               "simpleTags": [
                 "1.26.12-1-nanoserver-ltsc2022-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:f54de1134b5f4b8f9119fb42b8b35fdafbaf439c93f78ee7f50b77650e572a35",
-              "baseImageDigest": "mcr.microsoft.com/windows/nanoserver@sha256:73dc8a32859883de357aec9c36847b5b07bb22bb60d4c9cca7d240f9d733fc97",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:55a6a18587bfb63ae35da4c63ba71282bd025ea83689b7ca5aaadbef787e77eb",
+              "baseImageDigest": "mcr.microsoft.com/windows/nanoserver@sha256:c977d4012a88237627951f917efb2e2f4098c952dd9d86b3423838bfa16e279b",
               "osType": "Windows",
               "osVersion": "nanoserver-ltsc2022",
               "architecture": "amd64",
-              "created": "2026-12-09T10:24:09.7314756Z",
+              "created": "2026-12-14T10:27:51.7577068Z",
               "commitUrl": "https://github.com/microsoft/go/blob/b0a4604cf1e0a996da89acead45be9f3397102f0/src/microsoft/1.26/windows/nanoserver-ltsc2022/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:585f7406b167fd9c89a0433d94f90d699846efbfdd2d06b946e7951d56679de3",
-                  "size": 1244
+                  "digest": "sha256:2ea83cbf6e72fb5dd9602525d48a56055968098113a225fc2656de642772e43a",
+                  "size": 1254
                 },
                 {
-                  "digest": "sha256:3ed9fdc3b1f9b0a5c3007e7a84598b2001954e9c53e8466c2df8081fcced5c30",
-                  "size": 83679
+                  "digest": "sha256:6fb050d2a9d95c4c78ac6797fa3079b44f2e692632e211cd2723df260ed518b5",
+                  "size": 99419
                 },
                 {
-                  "digest": "sha256:9578859c7ad65d5f4a2f19d475dc98e2d028a45df12f7a755fe3f36e8d9b9b39",
-                  "size": 85957206
+                  "digest": "sha256:a9063d755758bc8d29dc3a08bf1f8d3fe66df3e82809cee0182ec7a757110599",
+                  "size": 85944494
                 },
                 {
-                  "digest": "sha256:10a0b77fd82f5f276cd1a9a007db83fef07e513cda568cd6a731c23eaefa9a6f",
-                  "size": 1038
+                  "digest": "sha256:5a5cec9106253373b777005b285a9912431760a487eef174e43cd23bc8086d40",
+                  "size": 1040
                 },
                 {
-                  "digest": "sha256:851d2be3160ca2a6306451da3431ca40b4703eb5499eb2f9646689da427ff759",
-                  "size": 1045
-                },
-                {
-                  "digest": "sha256:6eecade4bbfa503c46cff2acf9b1733367cec640d22ce7d7eb17a66c8d4c0c00",
-                  "size": 78858
-                },
-                {
-                  "digest": "sha256:e3a8a3a2b53890961e988f5b58f7378fe029f82dfa0d049a2ef4b17cfebaf0f5",
-                  "size": 1031
-                },
-                {
-                  "digest": "sha256:36c29492eb4b6494350b3554f8cdcaf9e1d211e1ee9fdbbef4d48cc2acca859f",
-                  "size": 1039
-                },
-                {
-                  "digest": "sha256:2bf962cdf4886a3a09589579c11ad9a9ab41eab61c0d9c2e7e6c54685eb25161",
+                  "digest": "sha256:5b7f6f5f50c0109da61a17e20bde7f87a7a876634ed5cdc984e22cac079bbcf9",
                   "size": 1041
                 },
                 {
-                  "digest": "sha256:c30dc64c2e3bd5f7d413ae35842a94874dfe4ed5ed13e786d272e29666bba899",
-                  "size": 126656363
+                  "digest": "sha256:8f492e10dcac914a8ff00c7fa33c6a4e6386ebd7acbb5c2896319648ab1abf30",
+                  "size": 79545
+                },
+                {
+                  "digest": "sha256:6042c9d89de603d97d0a1f4d9696d62bb0381a0595b62c762f2f8e8fe2f05685",
+                  "size": 1041
+                },
+                {
+                  "digest": "sha256:66531c9832e8fc7e588fabeb5e1766c48022e82060ae23c4368fe7458a7d8773",
+                  "size": 1041
+                },
+                {
+                  "digest": "sha256:f8fb726961196c3f6ffa4ed4a4b4cf27bda428a8ee96c9fa44bf030d39c96a4d",
+                  "size": 1038
+                },
+                {
+                  "digest": "sha256:19d474e8e07a14abf46c7d65a8961be5526ae676cfbb43ebf0ac2c3c71b7a3f9",
+                  "size": 126655052
                 }
               ]
             }
@@ -326,8 +326,8 @@
         {
           "productVersion": "1.26",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:5bb6828bcde5edd4d77e1d7253f19d33a9f83d21ab3e5b0386306421a4eac150",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:dab5542097e4378cca269c8f9b2213d17dd426ce369dd399b446c4901d7b45cf",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1-nanoserver-ltsc2025",
               "1.26-nanoserver-ltsc2025",
@@ -342,53 +342,53 @@
               "simpleTags": [
                 "1.26.12-1-nanoserver-ltsc2025-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:5ba9793b6ff42e62d32ae5cb3fe343064c1db3cfd8cc361c4420db809aff6c17",
-              "baseImageDigest": "mcr.microsoft.com/windows/nanoserver@sha256:4a74d1ce2c95d2236e84c79295fd473e68b5899d8b465d940aa145e7fc63526c",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:7c1f5b52f013fb1a74aa4a5ab41f1aab5a489d1f714a919076cf50fe78db9516",
+              "baseImageDigest": "mcr.microsoft.com/windows/nanoserver@sha256:f29bdbc2a50e7c954c5514c24f94016446cf161906444cc007a1e0973ceb8065",
               "osType": "Windows",
               "osVersion": "nanoserver-ltsc2025",
               "architecture": "amd64",
-              "created": "2026-12-09T10:27:44.7442458Z",
+              "created": "2026-12-14T10:27:03.575779Z",
               "commitUrl": "https://github.com/microsoft/go/blob/b0a4604cf1e0a996da89acead45be9f3397102f0/src/microsoft/1.26/windows/nanoserver-ltsc2025/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:e4444f31ef9b16bad2fdb09a637740f18c85c0ba5794643eb3985b6823bd55a0",
-                  "size": 1248
+                  "digest": "sha256:0a7047887e5c3ef45910fbb308f71a742df12d4824287a9030ffd12646290ac1",
+                  "size": 1219
                 },
                 {
-                  "digest": "sha256:5b13f4dea2d33e88a8b27bfbabb0001e6f0726cc263947202b86466e78b6bafa",
-                  "size": 90934
+                  "digest": "sha256:b644c62f06307abe46a4bc03f0ccf97ba0c1abad6b69a803bff0b5173ef273b5",
+                  "size": 90391
                 },
                 {
-                  "digest": "sha256:13f6988b2b3cfffb74764ca825f24de97a9c68f4906f366ec371dc2560523456",
-                  "size": 85986213
+                  "digest": "sha256:3e42678133fb2722f3b354c078e15ab34227b0ed58bedd7e607c1f250d8954cf",
+                  "size": 85998949
                 },
                 {
-                  "digest": "sha256:a383445349897c8b5c66ff571f7df3140bf7b08e524eb8ceb57b175b0c707ee6",
-                  "size": 1036
+                  "digest": "sha256:896287e04c906ee01b84ed76f24934df262ffb8c62b5e083547789e115e26e65",
+                  "size": 1072
                 },
                 {
-                  "digest": "sha256:d32a629ec13a7816e7fd4daef59d833e84346bd8338baadeece11d7aa20b4a76",
-                  "size": 1074
+                  "digest": "sha256:f5f9784e21e6b82b7bf887b34e05a5a2251d414fad77b02b4ccf551c207b1c49",
+                  "size": 1002
                 },
                 {
-                  "digest": "sha256:a5381993c0d9c5b694ce1b01d60ee7506127271543ccf97f90f59b4fa660a323",
-                  "size": 75177
+                  "digest": "sha256:fec9fa29767ac9a7077d245f0174c345e727f205290caa67ba8aedae07d536c3",
+                  "size": 75149
                 },
                 {
-                  "digest": "sha256:569173843271742f5d987ff3789997a8026d284903afc5388ee4792274cc6eea",
-                  "size": 1036
+                  "digest": "sha256:376c98165ea035f1cec77a261cdba2da757e3f2c34eb9b48a726025ac19a787b",
+                  "size": 1010
                 },
                 {
-                  "digest": "sha256:f0fe1f0c7d0c169ded15759fdfc7654c4d116ef02d8bb33527670d7a81f5722e",
-                  "size": 1007
+                  "digest": "sha256:01d2724969391b67c469153bc9d8333ba85f61c739f4b875f99063e8544e7029",
+                  "size": 1119
                 },
                 {
-                  "digest": "sha256:9fdad68589d3ede01f0b9115c01a727740d9f886378ba42f7748a4c1d79f793d",
-                  "size": 1032
+                  "digest": "sha256:b1364f672f8feca3f0f66d7e41b4b4437923d624c2b874195a2e134c48103751",
+                  "size": 1030
                 },
                 {
-                  "digest": "sha256:2f4bb0f36745013d9f150cc30c193fc12282f83c776d4dbbc6dbcab73a515e60",
-                  "size": 200480225
+                  "digest": "sha256:c3a87e995b04a1c9a14d50d9ca3dad05d570e0f645c39141879cf0b2dd38c868",
+                  "size": 200494499
                 }
               ]
             }
@@ -397,8 +397,8 @@
         {
           "productVersion": "1.26",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:e0768194cb0091f460a23a65316fdd383e85f8c3c2ee32ed8861aee23bb58748",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:bebf885ee15ad062015f76bd7d33a9232309e2a43297103b24ac404dcd927a1a",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1-windowsservercore-ltsc2022",
               "1.26-windowsservercore-ltsc2022",
@@ -413,61 +413,61 @@
               "simpleTags": [
                 "1.26.12-1-windowsservercore-ltsc2022-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:e4dbfc67a8ce505b1f6a3c0519f1f1548a5236b52338500e9d71a5a322161f8f",
-              "baseImageDigest": "mcr.microsoft.com/windows/servercore@sha256:1520c30a2270d9033b6d7af8c7b6d7c66af25159ac87d95cc844d2116fd3e609",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:30a09b61b83278dd22bcaf776063c88c0d0d9fa0c51464daad84f87ea7bffce3",
+              "baseImageDigest": "mcr.microsoft.com/windows/servercore@sha256:bd297a590b34334c6985e02727de43f3bdb9b7e4b0eed94c847321424f7f849a",
               "osType": "Windows",
               "osVersion": "windowsservercore-ltsc2022",
               "architecture": "amd64",
-              "created": "2026-12-09T10:21:43.2540496Z",
+              "created": "2026-12-14T10:25:59.5436757Z",
               "commitUrl": "https://github.com/microsoft/go/blob/b0a4604cf1e0a996da89acead45be9f3397102f0/src/microsoft/1.26/windows/windowsservercore-ltsc2022/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:5b8ce6a09f817591b3a82f36125c81ec12a58e21c5e7fb129bcd1f62380d35fb",
-                  "size": 1446
+                  "digest": "sha256:5df077a1829fc89b0dce3c0a93ed5e7005d21f5d9a09debd0d5181cded643aa5",
+                  "size": 1445
                 },
                 {
-                  "digest": "sha256:291ef5856ebc79931a7e0b563660af8a2621f710b0bfd866f32e0c7f5b695629",
-                  "size": 86346389
+                  "digest": "sha256:fc3de0f72d5518a8a7d80ab353210fd2864fc01fa5102aebcd4bd74d7a8edd99",
+                  "size": 86355567
                 },
                 {
-                  "digest": "sha256:fb0f13ba491c30bc6044053bc0bac6ca6be360988590bbc2c417514743a8e3c9",
-                  "size": 1295
+                  "digest": "sha256:438342780d692e3261e1da788c79272cffbec6fa21a5431abc87521d316f9a38",
+                  "size": 1298
                 },
                 {
-                  "digest": "sha256:4d5bd0f01747ff7468bb289c18117928c146a9bd0da57713c7cdb12cf31a492f",
-                  "size": 316116
+                  "digest": "sha256:16b0c5bd4fad341b3be193a10fdea8af16a092f86880135cfe59c030cec9aca6",
+                  "size": 317111
                 },
                 {
-                  "digest": "sha256:5a5d77e651295ace674232e4a9e175a8c9fc5e3146602880add2215ca2df2449",
-                  "size": 1295
+                  "digest": "sha256:03104ae9d0656111b24fb47e31f00b9cc8bace89a4d747cb2cfb23b2178f43e6",
+                  "size": 1296
                 },
                 {
-                  "digest": "sha256:416f5069aa91febc692b0307d7df679e5dce357a91859872c9639a838152e660",
-                  "size": 43320631
+                  "digest": "sha256:2ef188811f2f7487d556354721e99a1f9a358b3fd9a071310d055d7caf7f3641",
+                  "size": 43320112
                 },
                 {
-                  "digest": "sha256:66d712596d3c03f0e06bc562c4541973ac7bfac60dc5c0d5430fcf398acec6d9",
-                  "size": 1299
+                  "digest": "sha256:cbb0cdc55acab447bca0186c2c84fe0bc4d60c3b5aa54805f3493000e82f4629",
+                  "size": 1322
                 },
                 {
-                  "digest": "sha256:e49190aaa3ccf8e90850858f99be4e570cc9a198ef149bff6b900f59c5a861f3",
+                  "digest": "sha256:7da935e23347298f51b8dd04aae6f83e372260b43635b25b155f585cb75d2fc8",
+                  "size": 1334
+                },
+                {
+                  "digest": "sha256:e8653fc6173d570b43be40ac8634d12c7f607f5be97182b1381b44f8153f3ad9",
                   "size": 1297
                 },
                 {
-                  "digest": "sha256:5d78863af0126a27caa2df6fdfe1dbc21ac65f77517c2a32217e5ec55b9596ff",
-                  "size": 1297
+                  "digest": "sha256:0e319655b6da27b13b62b5a310cd1370ed77a039275e3f95e5847f8eb2e6bc2a",
+                  "size": 1292
                 },
                 {
-                  "digest": "sha256:f0d7e414df0c51c592d742812338b4adddd0df7eaa0c0f774a462f6580ef3cf4",
-                  "size": 1321
+                  "digest": "sha256:a35a9cab5882edd625dce46699ceba1abfc02472df03116bf89a203f9625bdbd",
+                  "size": 1296
                 },
                 {
-                  "digest": "sha256:9c9347b03ce4c5033d8e7a35cb45438f1bf0771efd23c4b35f60843ad6771db7",
-                  "size": 1295
-                },
-                {
-                  "digest": "sha256:59e1b28cb235d4a139933672e8845aaf1a3eb04e08fee3883654c068e747aff4",
-                  "size": 772258968
+                  "digest": "sha256:781e36545d6f08e33a84789a6f358b9dfa4f7cef6f2a7b71e85cd631a86d24b6",
+                  "size": 772343815
                 },
                 {
                   "digest": "sha256:3cc21a1b754848d23f00aa65cb94ec34c9a5dc6028b3aada42039c824738d02f",
@@ -480,8 +480,8 @@
         {
           "productVersion": "1.26",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:268dfb1a72d81355e13c4b3943ec6b49321793760bedeca0c186b8a15dde6a5a",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:8ecfe23cb905833379c3a8056426e4d5afa17b31bc6f0ad9812a62a9d86c9387",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1-windowsservercore-ltsc2025",
               "1.26-windowsservercore-ltsc2025",
@@ -496,61 +496,61 @@
               "simpleTags": [
                 "1.26.12-1-windowsservercore-ltsc2025-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:dc7ca1b3ef745fa1e00e66db28a7776e328294781469994ee924f2d2759f302f",
-              "baseImageDigest": "mcr.microsoft.com/windows/servercore@sha256:38d61956eefb7902210f85f77ccb4b5f8a9d31ee31dba75191db0207a3ba2e55",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:679469a3e830bc4471bfe216f101cc373464e9fe0a0a9d6b6e638768e97fda34",
+              "baseImageDigest": "mcr.microsoft.com/windows/servercore@sha256:ff9b3cd907a8ad1f2634cb194f9687eee3f78698a08c39abb66e9752876f3a95",
               "osType": "Windows",
               "osVersion": "windowsservercore-ltsc2025",
               "architecture": "amd64",
-              "created": "2026-12-09T10:25:50.4184279Z",
+              "created": "2026-12-14T10:25:07.288284Z",
               "commitUrl": "https://github.com/microsoft/go/blob/b0a4604cf1e0a996da89acead45be9f3397102f0/src/microsoft/1.26/windows/windowsservercore-ltsc2025/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:e61e6dc82d81ab876ab30afd94db1826bf4b113798737fb0a495d57106c88bdf",
-                  "size": 1437
+                  "digest": "sha256:07a7b752753de7c9230ab6dba60bc88ebe1f3c32d736e55cb491313ee54129dc",
+                  "size": 1435
                 },
                 {
-                  "digest": "sha256:5e701950c83576752cb941d959760b1b7a6ffab10e11231bed6218d38b017cc0",
-                  "size": 86658420
+                  "digest": "sha256:ad41f0aa2718fc5fe2996244340fd08de9e25feaba5619fd4316957fae7c1904",
+                  "size": 86657247
                 },
                 {
-                  "digest": "sha256:041fe09e05ac491e8dab51d0e8ac09c0a153db15193c3961419d0bc09065be7c",
-                  "size": 1289
+                  "digest": "sha256:828eb36805391ef3bd0d4bf449268df84b41ce03ad2c535bd5cd8f8f531597e0",
+                  "size": 1267
                 },
                 {
-                  "digest": "sha256:61f39824d3608f8e29f9438c181d6df8c5c6528bd36134bf0d07c2a33f02eef1",
-                  "size": 355577
+                  "digest": "sha256:10d00e6acb82b42a18801a3309d6beb8c9b68f52d0b87924cb5cefb13ddaf7d2",
+                  "size": 355270
                 },
                 {
-                  "digest": "sha256:0fb8feffc5f2c4e0e146c43a3bc692dd13ce2d66544774b4e08ff20118314fe9",
-                  "size": 1263
-                },
-                {
-                  "digest": "sha256:245756d1806d1ae8a7623463204ce0ee9a36f787e5fbe63773c19cb3f7684ae7",
-                  "size": 43356256
-                },
-                {
-                  "digest": "sha256:065341b647a09469d73406b8daa25db2a53ca249cd04ac29ca523b5b32021caa",
-                  "size": 1304
-                },
-                {
-                  "digest": "sha256:8d13670aecda5687d3a0be55ac61927f81e38fbe03b864e68cfadb290afd9415",
-                  "size": 1258
-                },
-                {
-                  "digest": "sha256:550ca5d4de190ce5a7ffe32f1b52917a215302d5988f7341bbe10c25f451ebc5",
-                  "size": 1265
-                },
-                {
-                  "digest": "sha256:0ed38c3495b810100de432f825dcd4c72a82933a734a620e98494ab0373f37bb",
-                  "size": 1294
-                },
-                {
-                  "digest": "sha256:04d92a5d47c25fa7f3f2c5a65256c1fe91d37416d89444ac1079e172ff5f7b6c",
+                  "digest": "sha256:b3ac6647dd69edf9dc794f17f172653c7a1d84ca06e37b4d1fe680c77f22425e",
                   "size": 1261
                 },
                 {
-                  "digest": "sha256:e16d773b740479fd6c8a2c9f30ce11d52ad7f5584944894ef1df8e0a8d978c71",
-                  "size": 894497090
+                  "digest": "sha256:997fa41b6e5be1d42c326f645aadf208d259f7e5288cfabb28e77db6627edb9e",
+                  "size": 43355745
+                },
+                {
+                  "digest": "sha256:8d4ce6057e52f53f49f88f4a739b23f0b5beff64ca21cbef5b0788c12cc63dde",
+                  "size": 1269
+                },
+                {
+                  "digest": "sha256:a0c1b0a44891c363a09943eec371b89c97bba450ac57e1ea63a6e5a02cd37555",
+                  "size": 1339
+                },
+                {
+                  "digest": "sha256:5f1b32c97d48749dd8403e2845b22dc7151868f6a894cb1a51d5bcf157e087ed",
+                  "size": 1265
+                },
+                {
+                  "digest": "sha256:b710cb43a93912eae86362d4f9fbc1e05955e231c8b7f8e987c1148f0fbe562f",
+                  "size": 1289
+                },
+                {
+                  "digest": "sha256:0582c10024dbcf5543c158197af060cdcc4f03bc97bca303b99cfca08021a6a2",
+                  "size": 1345
+                },
+                {
+                  "digest": "sha256:afaa0cf733bbf0f56db97f47c2740231c9f99d7656a0032313ea07650747bc3d",
+                  "size": 894809857
                 },
                 {
                   "digest": "sha256:0938cf51b672b81c9804d1d5f0c57031c931f41b279270e84820c63642d6a3bd",
@@ -563,8 +563,8 @@
         {
           "productVersion": "1.27",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:f78c35d2542775f880e697932f195e3ce4689bbb5e35562e2901b903532b11e2",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:42dd2305459cb81b280e8948ee529446bc331023be00904f5c1f1c71d44f4f52",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1.27-azurelinux3.0",
               "1.27.5-1-azurelinux3.0",
@@ -577,12 +577,12 @@
               "simpleTags": [
                 "1.27.5-1-azurelinux3.0-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:91c973b552b7b5f5ecb533b78a4aace62f17d1db3937f31faec1bfe270a38376",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:d0364d7a968b9f88631fd0c84b007339d9598b5fcdb2e9bfda0a8c898f7ba742",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:1d09363f053fb32d45e836e7ba61d9b61e7253cb329b94dfd6ea0714e4ff4764",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "amd64",
-              "created": "2026-12-09T10:17:05.1101569Z",
+              "created": "2026-12-14T10:17:51.9087918Z",
               "commitUrl": "https://github.com/microsoft/go/blob/ba5ac6b5419dcc3b331bc8d7314b1c627e3674ea/src/microsoft/1.27/azurelinux3.0/Dockerfile",
               "layers": [
                 {
@@ -590,7 +590,7 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:b90fa989735c74af5553f5579344bec1c4841fbaf97d1d7ccf15e3cb033f46ff",
+                  "digest": "sha256:19448bddeea7b54a34ebb750cf1c4a2314ca7b14fc9f8f22fb6f3f137bf7406b",
                   "size": 142
                 },
                 {
@@ -598,12 +598,12 @@
                   "size": 90849210
                 },
                 {
-                  "digest": "sha256:bb04f6f32c9047875a97002ea34b6eb5b9c21aa5df54a5eaa9414e470316ed6a",
-                  "size": 180808351
+                  "digest": "sha256:eb3bb4b25fb55bae754c82c441443cb6fd58008b388dfc224dc48649ef269068",
+                  "size": 180717208
                 },
                 {
-                  "digest": "sha256:1434277d396fa8de55fb201c59c4928d68dba41ed01d1b8e7424d8e68614be1a",
-                  "size": 33056584
+                  "digest": "sha256:85be780d74573d4ab859afe80d492f3c35614ce540cbad3047f60966f54063ef",
+                  "size": 33056322
                 }
               ]
             },
@@ -612,12 +612,12 @@
               "simpleTags": [
                 "1.27.5-1-azurelinux3.0-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:5caa8a82eda3eef6e5083b08cd45a21447da2e3abca50c6048ff81bbe501a035",
-              "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:d0364d7a968b9f88631fd0c84b007339d9598b5fcdb2e9bfda0a8c898f7ba742",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:58747335cc1e2703aa2ff67483206abd42aedc3c920080bf327eb338cc1975e7",
+              "baseImageDigest": "mcr.microsoft.com/azurelinux/base/core@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
               "osType": "Linux",
               "osVersion": "azurelinux3.0",
               "architecture": "arm64",
-              "created": "2026-12-09T10:14:35.3204573Z",
+              "created": "2026-12-14T10:18:01.8364889Z",
               "commitUrl": "https://github.com/microsoft/go/blob/ba5ac6b5419dcc3b331bc8d7314b1c627e3674ea/src/microsoft/1.27/azurelinux3.0/Dockerfile",
               "layers": [
                 {
@@ -625,20 +625,20 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:ce7e7983491f80ab02947aa6dec7c33b216d5d6d11da0c1c8b281e13e5e6498e",
-                  "size": 142
+                  "digest": "sha256:24e733c982928658ea9773a7c5e8038f4ebfd63697a7d8c4481466541714ddd4",
+                  "size": 143
                 },
                 {
                   "digest": "sha256:ed957ca9e0699f68051edf69dc7bdd95bb5ec0c9e490de94df3e2e06df16c3cb",
                   "size": 85467463
                 },
                 {
-                  "digest": "sha256:1f857b27bf0ae9e98019455964dcbf8cd0970bf5bb69376545bbb01b79b01b7f",
-                  "size": 173085489
+                  "digest": "sha256:f4ac50c83b7c04d9de8c0283d154b699447259cf2ab4cc33b11e3d58d2e861e3",
+                  "size": 172898388
                 },
                 {
-                  "digest": "sha256:6f8408adfce2f56b5c72efec622c2d38e6987383d65b1c751df24e33294cedfd",
-                  "size": 30806488
+                  "digest": "sha256:dc0bea02b59541b94a963b014a14aab8ee9652a22b28b47c0287eae06290c9df",
+                  "size": 30805742
                 }
               ]
             }
@@ -647,8 +647,8 @@
         {
           "productVersion": "1.27",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:efdb73944b69281a7a3befca0b33fb461bea661b9258c5152e35fae37f2a8bb9",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:6a55dabb99c5a10028bb56f71fcb3e3d02f17117698351c85f66889d2306230e",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1.27",
               "1.27-bookworm",
@@ -664,12 +664,12 @@
               "simpleTags": [
                 "1.27.5-1-bookworm-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:097b54083b27aa8cd3a4cd077da64a66c6fbcb5cad47b9b50e161d398acf3c5d",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:516741776d38015730259a7088f5128b8c0c457205541f38daaf98f2176dfd16",
               "baseImageDigest": "mcr.microsoft.com/mirror/docker/library/buildpack-deps@sha256:d53764b18bfc089bf80ad00cb0312a7bcbd13a208d39f03070fc4bc88518fd20",
               "osType": "Linux",
               "osVersion": "bookworm",
               "architecture": "amd64",
-              "created": "2026-12-09T10:18:10.754136Z",
+              "created": "2026-12-14T10:18:27.8930177Z",
               "commitUrl": "https://github.com/microsoft/go/blob/ba5ac6b5419dcc3b331bc8d7314b1c627e3674ea/src/microsoft/1.27/bookworm/Dockerfile",
               "layers": [
                 {
@@ -677,20 +677,20 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:cf0f7cb281990267fd9664329aa5d947a9c329410ccd32b4cd0e580912b4060e",
-                  "size": 143
+                  "digest": "sha256:b70bfee45c70735ec16a1505b78502e0046a751f7e3316c60fd88f713435f164",
+                  "size": 142
                 },
                 {
                   "digest": "sha256:91a32343d2c263632844b3c48b22fe50c3ae9121e4c3ddc8e170405fc0b024f1",
                   "size": 90849210
                 },
                 {
-                  "digest": "sha256:aa91f870d09a624c8a77362e477b6c7dae517164dc92b718e8c592a7d71ce8a3",
-                  "size": 191706458
+                  "digest": "sha256:a42aaf878ae2e34284e48768ece919a2398d9bc4666e6b6cd1aad06ccdd282ec",
+                  "size": 191706294
                 },
                 {
-                  "digest": "sha256:092e3717bcbbcf9042152000ac08cf9bbb3bc10f780cb9c72a7b9d959845d440",
-                  "size": 329063
+                  "digest": "sha256:4da0e15e8fb849139a6c7baa541e169b8f84a8d4f6e2f50d54087efbb92de43b",
+                  "size": 329073
                 },
                 {
                   "digest": "sha256:2ebee19599bb8467fb34fa13554d9d7a5f26be39115b8e6f74465e5e7c905942",
@@ -711,12 +711,12 @@
               "simpleTags": [
                 "1.27.5-1-bookworm-arm32v7"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:0a85d22b4d6d63d6a909d36c1cde03744230fd658a6b2a4e4d9ac59df8238c5f",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:a9aa69525d2eda63a0ae5da09cd3d70404fe75a48ef3d1a20ea575aa7a8fd32a",
               "baseImageDigest": "mcr.microsoft.com/mirror/docker/library/buildpack-deps@sha256:d53764b18bfc089bf80ad00cb0312a7bcbd13a208d39f03070fc4bc88518fd20",
               "osType": "Linux",
               "osVersion": "bookworm",
               "architecture": "arm32",
-              "created": "2026-12-09T10:14:42.7315761Z",
+              "created": "2026-12-14T10:18:46.5537261Z",
               "commitUrl": "https://github.com/microsoft/go/blob/ba5ac6b5419dcc3b331bc8d7314b1c627e3674ea/src/microsoft/1.27/bookworm/Dockerfile",
               "layers": [
                 {
@@ -724,7 +724,7 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:90ae1a8e47ebba0a1548e2f89ebd9de3786e975c9899e2088b8232cde5927aeb",
+                  "digest": "sha256:f0a4142867566fac42b4b60d2abf3e498c5d2ed076d75fb0e6f19dd64d740d3c",
                   "size": 142
                 },
                 {
@@ -732,12 +732,12 @@
                   "size": 89131022
                 },
                 {
-                  "digest": "sha256:02a93f0ff63de7c6aba23441b49024252019fb4218d96a74d997780d179a19a7",
-                  "size": 155125172
+                  "digest": "sha256:28cdb4a0d3efdfaddc234648c0a40c6d373534b6e7ab06b0cafbd38546fe7857",
+                  "size": 155125161
                 },
                 {
-                  "digest": "sha256:10621704b1239ebc53d1e10a34b5504a31f07208a9682353756249c934057e0d",
-                  "size": 328978
+                  "digest": "sha256:ffbc6da724cfa17c80965819af5b9c36d543b08fc87307cfb786d2b56b34f1b7",
+                  "size": 329037
                 },
                 {
                   "digest": "sha256:48471654120dc0d60b4dc1c33a7d658cbab567dcddd333e0e663d0f192976946",
@@ -758,12 +758,12 @@
               "simpleTags": [
                 "1.27.5-1-bookworm-arm64v8"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:b5b73345fb0b1cf7b264ac3a70bba04984569db246e91b46fdcf86b2e00bd0ee",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:018cd0d53d8ae8936ad299277455f672f98894ddc019296b1c89780d60ab6351",
               "baseImageDigest": "mcr.microsoft.com/mirror/docker/library/buildpack-deps@sha256:d53764b18bfc089bf80ad00cb0312a7bcbd13a208d39f03070fc4bc88518fd20",
               "osType": "Linux",
               "osVersion": "bookworm",
               "architecture": "arm64",
-              "created": "2026-12-09T10:15:43.3304378Z",
+              "created": "2026-12-14T10:18:46.360441Z",
               "commitUrl": "https://github.com/microsoft/go/blob/ba5ac6b5419dcc3b331bc8d7314b1c627e3674ea/src/microsoft/1.27/bookworm/Dockerfile",
               "layers": [
                 {
@@ -771,7 +771,7 @@
                   "size": 29
                 },
                 {
-                  "digest": "sha256:daeffd15db82ef9146c3ba889016c7927df93426857898d8496cd9ea08aeedc8",
+                  "digest": "sha256:f0a4142867566fac42b4b60d2abf3e498c5d2ed076d75fb0e6f19dd64d740d3c",
                   "size": 142
                 },
                 {
@@ -779,12 +779,12 @@
                   "size": 85467463
                 },
                 {
-                  "digest": "sha256:c84f40b0804814a8f344f0ebb7f80e67ea93c42d8d05f3e8bd098d6538d01c09",
-                  "size": 184493255
+                  "digest": "sha256:5e22b5531ec46e66a0254d568e51f4d785f5dc48b6b449f78e7de9a3b317de80",
+                  "size": 184493167
                 },
                 {
-                  "digest": "sha256:678a6913aa64de0b9ee7f770f523062ca8ed363b5251ae886fd1f5f3a28fcc32",
-                  "size": 329071
+                  "digest": "sha256:364c020ae8c4fd79d7b7271ae270c7f26cca7a97dda64db490b62e99bacc7d12",
+                  "size": 329005
                 },
                 {
                   "digest": "sha256:a97d72c9bc1ded9e82ea9e4013955b9bda5b50cfa9194a6f781779c062b50809",
@@ -805,8 +805,8 @@
         {
           "productVersion": "1.27",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:77a3503b9a118cc5fcae3e065c504be31de6dd6197c50b5762fce24f2ef0c3ee",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:8fd69876e14c8760ad5c87de4399e7829b883d21c6f6eb29ddf0a7e85155e1d9",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1.27-nanoserver-ltsc2022",
               "1.27.5-1-nanoserver-ltsc2022",
@@ -819,53 +819,53 @@
               "simpleTags": [
                 "1.27.5-1-nanoserver-ltsc2022-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:4a1f34c01cea55d2f5712a4201476cc2a14b33c1306c0e973716777ac86f363c",
-              "baseImageDigest": "mcr.microsoft.com/windows/nanoserver@sha256:73dc8a32859883de357aec9c36847b5b07bb22bb60d4c9cca7d240f9d733fc97",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:37b3f6a7d17750739504fabe0ddfff9a4e4ecfafacbcfe16ae856c11684c5f84",
+              "baseImageDigest": "mcr.microsoft.com/windows/nanoserver@sha256:c977d4012a88237627951f917efb2e2f4098c952dd9d86b3423838bfa16e279b",
               "osType": "Windows",
               "osVersion": "nanoserver-ltsc2022",
               "architecture": "amd64",
-              "created": "2026-12-09T10:23:33.4759887Z",
+              "created": "2026-12-14T10:26:02.5826085Z",
               "commitUrl": "https://github.com/microsoft/go/blob/ba5ac6b5419dcc3b331bc8d7314b1c627e3674ea/src/microsoft/1.27/windows/nanoserver-ltsc2022/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:293b6af8edeae0fd41e4ae5582e605e59aa3255a219c1b5c4363605a4f7b834e",
-                  "size": 1243
+                  "digest": "sha256:51442787fbfbd10996dd6fc92651c91af5416eff9e80bdcd69933ef4ba050cb7",
+                  "size": 1256
                 },
                 {
-                  "digest": "sha256:07d723140021ed60361d1b1c78f6d4ca3bcfd97b0380a01a44327f05989d5425",
-                  "size": 88953
+                  "digest": "sha256:45b15bbc14d51d5df8e782d60e7d62c981b7283cb4b14b7d5f3c24e8a02e0749",
+                  "size": 97449
                 },
                 {
-                  "digest": "sha256:d038ae6e51fc6bf9365f6cde65aafa7220e3750ba2d98b88bc7d36cfb9a04d27",
-                  "size": 91071385
+                  "digest": "sha256:62477dfeb5788128b1d72c82ebc8351cc343344df94666b3472555d1fdd316bb",
+                  "size": 91070868
                 },
                 {
-                  "digest": "sha256:964b43ad6548c7ebac4b9a0b951add7296470819ddde54728ecc72c4825f367c",
-                  "size": 1035
-                },
-                {
-                  "digest": "sha256:6a02da115f2ffc4eedc12870a338ccdf2f6dee955ed1bf9f063bd81a2e5ddf57",
-                  "size": 1038
-                },
-                {
-                  "digest": "sha256:4b0ca4cadf89e613c58f0641c71998afeac98552811c1c471c70d60c3735d255",
-                  "size": 80476
-                },
-                {
-                  "digest": "sha256:224ac56b265d94a5e3ccfb924680ec74e156e23afb3f0ad075320c1195c0771a",
+                  "digest": "sha256:1dc72f2ed9866e5e23dd59ae8480030d6dadfd23484ed2d1af908fcdc8eaeb66",
                   "size": 1040
                 },
                 {
-                  "digest": "sha256:56d255928a4f83f80728a96c420e786021b974701fee6098f2f8c94fc4b69829",
-                  "size": 1041
+                  "digest": "sha256:b45e47fb9630a90dc90bdb1199d0d3a5c3f1f8b45aed157b714272f6e37b2f4a",
+                  "size": 1037
                 },
                 {
-                  "digest": "sha256:ef476bb4ea6683653ff91f449f0e04f3fb9beafd5664332879c7405c6339a409",
-                  "size": 1041
+                  "digest": "sha256:6fc7bcd131ed1c5320a9439cd87fbb2097aaf60ba5721b6c7baf6f747b120a1b",
+                  "size": 88167
                 },
                 {
-                  "digest": "sha256:c30dc64c2e3bd5f7d413ae35842a94874dfe4ed5ed13e786d272e29666bba899",
-                  "size": 126656363
+                  "digest": "sha256:48454c85801fb06c281331656675f47b7c47b47d372fd5b01c3b355d307215cd",
+                  "size": 1042
+                },
+                {
+                  "digest": "sha256:4be805656e98ba42955a3dedd994e9fe21a6ccf8eb4cad2a5f123d7d70c0985a",
+                  "size": 1037
+                },
+                {
+                  "digest": "sha256:eebde6de7321d4eeca636eb604dfce8b75cec3eef7490aef684183b6f963b7ad",
+                  "size": 1035
+                },
+                {
+                  "digest": "sha256:19d474e8e07a14abf46c7d65a8961be5526ae676cfbb43ebf0ac2c3c71b7a3f9",
+                  "size": 126655052
                 }
               ]
             }
@@ -874,8 +874,8 @@
         {
           "productVersion": "1.27",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:1592e7bba34a684330164f445ad642ccc3fa683bbfe468a13ace45d0f454a468",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:eb6f26241414773e1adb2201345f8141b6621b2e7cc94877be43c02f6d48363c",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1.27-nanoserver-ltsc2025",
               "1.27.5-1-nanoserver-ltsc2025",
@@ -888,53 +888,53 @@
               "simpleTags": [
                 "1.27.5-1-nanoserver-ltsc2025-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:5595832fd4dd91c7ee1bf07800b6af5f85d232bc71c3795f05bffb8ecd2844c5",
-              "baseImageDigest": "mcr.microsoft.com/windows/nanoserver@sha256:4a74d1ce2c95d2236e84c79295fd473e68b5899d8b465d940aa145e7fc63526c",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:a5797be3539271e3debd5ddede098e2f734a26a053b32a0e3797ddb045239ec7",
+              "baseImageDigest": "mcr.microsoft.com/windows/nanoserver@sha256:f29bdbc2a50e7c954c5514c24f94016446cf161906444cc007a1e0973ceb8065",
               "osType": "Windows",
               "osVersion": "nanoserver-ltsc2025",
               "architecture": "amd64",
-              "created": "2026-12-09T10:29:14.5902863Z",
+              "created": "2026-12-14T10:27:19.0472923Z",
               "commitUrl": "https://github.com/microsoft/go/blob/ba5ac6b5419dcc3b331bc8d7314b1c627e3674ea/src/microsoft/1.27/windows/nanoserver-ltsc2025/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:3150edc218431f316ec17ab82eab16d261e9fabd11522b12888797613f3dcbc5",
-                  "size": 1242
+                  "digest": "sha256:89056121b008f29d211095db6d53e6e33b853108d581461f2d684946b101d679",
+                  "size": 1212
                 },
                 {
-                  "digest": "sha256:e4dad0640099a5a28c33804babb240216f69bad3e38cf7e6d32e017c6da91780",
-                  "size": 90711
+                  "digest": "sha256:a003f28b55f9cfabadbd85c741aae64719d02d4b2841adeb6488e819d0b8a009",
+                  "size": 90919
                 },
                 {
-                  "digest": "sha256:edd3d7aacccae74565bc30e3b544d2dd1bb18e02c3bcdd2f353e22685ab3afc7",
-                  "size": 91103233
+                  "digest": "sha256:b177ba27751c4df923e212cb90459054d334bacc2bcfab936c6f71334d9ae9e7",
+                  "size": 91128376
                 },
                 {
-                  "digest": "sha256:65a9f25d28ec531ea933fbf42031350a32083484a5fdaee5672eb2652baa9019",
-                  "size": 1008
+                  "digest": "sha256:de4fd724d61138f41b00baf08de5636344ad234b3e2ccda9563358d615c23ef0",
+                  "size": 1088
                 },
                 {
-                  "digest": "sha256:f5a22e51a04ba43df9eb8d0b510a683ef0a65cad1d2daa95fb38daae7b0c16ba",
-                  "size": 1006
+                  "digest": "sha256:a2de4d611e73d569c6018eccf2191927e20f3c2a2d399e8580e38fc6c28835cf",
+                  "size": 1104
                 },
                 {
-                  "digest": "sha256:611acf9813c512b837ae44d13179d35937693542cde127b9de07135b35d175e2",
-                  "size": 75007
+                  "digest": "sha256:5aa4ef53ff90c6e82e949b8db00377916cf2a1c0a7fd77039020b0b38d77d194",
+                  "size": 75213
                 },
                 {
-                  "digest": "sha256:d7c941e7098aa2de0bd9f50814bb34a3cb2f07a3ce9992ee1c6858dd01bfd0ff",
-                  "size": 1039
+                  "digest": "sha256:fb996a04c18dd17172cb614f07516a083a2969ed2927a22eeab756aad52f6c1a",
+                  "size": 1030
                 },
                 {
-                  "digest": "sha256:19436c11a4aa1cc398fef535f24add4d8fe4c232a3489b510e33dd0f3df7dec3",
-                  "size": 1034
+                  "digest": "sha256:dee157ed34dcd99e52dd458aa0476728b3e78a7f2713575777d602224bdc97e9",
+                  "size": 1032
                 },
                 {
-                  "digest": "sha256:b0c64b8bb9264cca3fff81d0ca2c1f77d067b5009cb282d17b64d50ca14d53de",
-                  "size": 1005
+                  "digest": "sha256:a9fba19e16abac0ed19defb508a8ed0f42b366352613e089c09a367d249bcaaa",
+                  "size": 1048
                 },
                 {
-                  "digest": "sha256:2f4bb0f36745013d9f150cc30c193fc12282f83c776d4dbbc6dbcab73a515e60",
-                  "size": 200480225
+                  "digest": "sha256:c3a87e995b04a1c9a14d50d9ca3dad05d570e0f645c39141879cf0b2dd38c868",
+                  "size": 200494499
                 }
               ]
             }
@@ -943,8 +943,8 @@
         {
           "productVersion": "1.27",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:5ac444f2c24dd3574d4ea6cddd0d668e6cb30c176cada790cade2bd6765ed7e7",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:aca5e58bc45942891525399a690e9e1b838c08b4f8324ea2e380ee31968ab87b",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1.27-windowsservercore-ltsc2022",
               "1.27.5-1-windowsservercore-ltsc2022",
@@ -957,61 +957,61 @@
               "simpleTags": [
                 "1.27.5-1-windowsservercore-ltsc2022-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:b30a3d05b721b9981831054442d7c56c78866c81ea49d5bae0cc6a501740643c",
-              "baseImageDigest": "mcr.microsoft.com/windows/servercore@sha256:1520c30a2270d9033b6d7af8c7b6d7c66af25159ac87d95cc844d2116fd3e609",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:0ec93176dcb784d4ddb9b6437f65c1e441b0d43518dcf00499cb02edfb50903f",
+              "baseImageDigest": "mcr.microsoft.com/windows/servercore@sha256:bd297a590b34334c6985e02727de43f3bdb9b7e4b0eed94c847321424f7f849a",
               "osType": "Windows",
               "osVersion": "windowsservercore-ltsc2022",
               "architecture": "amd64",
-              "created": "2026-12-09T10:21:07.0177798Z",
+              "created": "2026-12-14T10:24:01.7745485Z",
               "commitUrl": "https://github.com/microsoft/go/blob/ba5ac6b5419dcc3b331bc8d7314b1c627e3674ea/src/microsoft/1.27/windows/windowsservercore-ltsc2022/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:92055bc6356e626ec9cf32fab088344a1dc5852e4242fd33d002dbf3817564a6",
+                  "digest": "sha256:80e02c518a5a725770c7eb51a89f8cccb92748e0f34feda9b846e86ae985156e",
                   "size": 1446
                 },
                 {
-                  "digest": "sha256:8426f39ba6bad1ccc5a1225aae7350333cb76661da8a5633013abf0e6dc41464",
-                  "size": 91461771
+                  "digest": "sha256:598901821060525098f61a4b3fa2e8daf37c5668ab1e3683ad26d16987521e5b",
+                  "size": 91470139
                 },
                 {
-                  "digest": "sha256:67f4842ccd50cd81887b8516f032fb5ce14333781da3e4fae800780c6e9a3c9d",
-                  "size": 1292
+                  "digest": "sha256:12b24db4ca7d62dd6a70d9deae2b1ab0d9c4a5180471d5bc11676f078fc0c98b",
+                  "size": 1289
                 },
                 {
-                  "digest": "sha256:d04e9320c40df7e310037e8ed25470ef39cead5338c1f0b643f103306bb69d6c",
-                  "size": 316564
+                  "digest": "sha256:30f4b23a847f2f9bd9a8027eeb84195fef35b9bbe2e4b5219a564838e7f2572a",
+                  "size": 317124
                 },
                 {
-                  "digest": "sha256:bfce381fe36f0dec87a9d088163901a888954707ea43eeff221507fddf85dc49",
-                  "size": 1296
-                },
-                {
-                  "digest": "sha256:e4406014427a5e6128887a62522c68b8b6c19faa0a6e4b58dd9e197cd7ef30e9",
-                  "size": 43320004
-                },
-                {
-                  "digest": "sha256:a12dc907b962452433c7f6196f5bf6b05a07bc2c742c7a7a6fd1b47dc63e99e7",
-                  "size": 1296
-                },
-                {
-                  "digest": "sha256:d6301d40c88c1de2378e67dd3b40c270250108c0aef356beff9c486712654ee6",
-                  "size": 1298
-                },
-                {
-                  "digest": "sha256:b86ec2fb31047ca8e7b43fcbd09b43ae8bb41bf56cad4e5bbbcf352e0f1214b7",
+                  "digest": "sha256:b747265faaaf0242f5b1a8eee21685783900be9656bb02786f1a81975b1cb9dd",
                   "size": 1293
                 },
                 {
-                  "digest": "sha256:4fc36b16df18e2e091e5e36a27ff2e831832f12c3c801e741fde9a48b03250bd",
+                  "digest": "sha256:3b460d689c09bb7505e10930215e51d4762cfd7e2d05ff28120574c2ee58105b",
+                  "size": 43321387
+                },
+                {
+                  "digest": "sha256:0f0ab2ad352cbc781c5b399794fb00fa45dc269748dac2c11aeb5816869fd8eb",
+                  "size": 1298
+                },
+                {
+                  "digest": "sha256:74df5bed275dc403f2d2123861ee2a639f7ba7f48dc65b0bb7848157db173ebf",
+                  "size": 1326
+                },
+                {
+                  "digest": "sha256:6a56b77aff480f7016d3b45bba01d558180bb6c5ed5e930df91f0527a847ec8d",
                   "size": 1296
                 },
                 {
-                  "digest": "sha256:70af0b2977e31f3dc408acf2cf93486fb772c1d5ab46c1222f5a6c7b29fd487d",
-                  "size": 1296
+                  "digest": "sha256:e268c01d925011ea6324b7f2f2a79046d04e1f88a225eb3764509a366847602f",
+                  "size": 1293
                 },
                 {
-                  "digest": "sha256:59e1b28cb235d4a139933672e8845aaf1a3eb04e08fee3883654c068e747aff4",
-                  "size": 772258968
+                  "digest": "sha256:1615c25b2cf8243dcb2b9b96a3af2d98c612b403593858e319a2a1effee777ec",
+                  "size": 1336
+                },
+                {
+                  "digest": "sha256:781e36545d6f08e33a84789a6f358b9dfa4f7cef6f2a7b71e85cd631a86d24b6",
+                  "size": 772343815
                 },
                 {
                   "digest": "sha256:3cc21a1b754848d23f00aa65cb94ec34c9a5dc6028b3aada42039c824738d02f",
@@ -1024,8 +1024,8 @@
         {
           "productVersion": "1.27",
           "manifest": {
-            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:6bbd2c1358805f331844fcefb861170ece61597a8ebea39f19cc9374f67903eb",
-            "created": "2026-12-09T10:43:25.2930083Z",
+            "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:48c1929f014a51e12495468d094437163f47599dc0b774d1be697ad6c8d79cc1",
+            "created": "2026-12-14T10:41:53.4208574Z",
             "sharedTags": [
               "1.27-windowsservercore-ltsc2025",
               "1.27.5-1-windowsservercore-ltsc2025",
@@ -1038,61 +1038,61 @@
               "simpleTags": [
                 "1.27.5-1-windowsservercore-ltsc2025-amd64"
               ],
-              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:4cdda5676f0ae09b653393b1c42797ec559c04ed1c8a48cb7f8d856963a74ea2",
-              "baseImageDigest": "mcr.microsoft.com/windows/servercore@sha256:38d61956eefb7902210f85f77ccb4b5f8a9d31ee31dba75191db0207a3ba2e55",
+              "digest": "mcr.microsoft.com/oss/go/microsoft/golang@sha256:35ea370723e29c3414e162f4b4a360aa146b374fb3bd62c74af161cabd9872c4",
+              "baseImageDigest": "mcr.microsoft.com/windows/servercore@sha256:ff9b3cd907a8ad1f2634cb194f9687eee3f78698a08c39abb66e9752876f3a95",
               "osType": "Windows",
               "osVersion": "windowsservercore-ltsc2025",
               "architecture": "amd64",
-              "created": "2026-12-09T10:27:20.3103355Z",
+              "created": "2026-12-14T10:25:17.6867218Z",
               "commitUrl": "https://github.com/microsoft/go/blob/ba5ac6b5419dcc3b331bc8d7314b1c627e3674ea/src/microsoft/1.27/windows/windowsservercore-ltsc2025/Dockerfile",
               "layers": [
                 {
-                  "digest": "sha256:90c653a3f8add5d28d18d7a10f5b1e4b12d81c07af6331f68ab77206b5543f16",
-                  "size": 1415
+                  "digest": "sha256:52b1829be4a5275119327fb04491821deb264c04c68c32821621bb2f3f2c997f",
+                  "size": 1411
                 },
                 {
-                  "digest": "sha256:2a28618d73df9b922d8b68ab92a0f6d39ec6fd0bf426e988a888a62d4cc4c40e",
-                  "size": 91790904
+                  "digest": "sha256:c9fc1b0468ee98d2f5cb82dcad6645d860c69e126bcba6b19db34e0b02ea264b",
+                  "size": 91798494
                 },
                 {
-                  "digest": "sha256:cb77624dc2922182d0497957740ae43ae9f6923c43507625b1e47e8d7ebcfef3",
-                  "size": 1261
+                  "digest": "sha256:b740cbfc45024600c418c27d33c1b89d52350318622e9fe5c3fe7ee180690e77",
+                  "size": 1336
                 },
                 {
-                  "digest": "sha256:acda8470ca879f92f094e494723e8f816e50c40794bd4ce763f2b1bc70cee459",
-                  "size": 355702
+                  "digest": "sha256:5b347274c28a69e2e2e35f28b8c635b89de74cabb95fcf603abb61734dc2a695",
+                  "size": 355727
                 },
                 {
-                  "digest": "sha256:fc01fe15e7b45db34d73da942e1049734374a1ca937fb4db25990be737ba25de",
+                  "digest": "sha256:9df369118aae4236e8adb768e78b954a73459057a2f108af046d9da2562838ac",
+                  "size": 1312
+                },
+                {
+                  "digest": "sha256:e0040dc09ab3a98561a48e0c5aef0526fcd7b76660819c6d5f7677e4dd265d31",
+                  "size": 43356458
+                },
+                {
+                  "digest": "sha256:b1e8845387c9e7adfc6b51539c3aca9be0a7cbceb9dd89e06941682246c8a81e",
+                  "size": 1264
+                },
+                {
+                  "digest": "sha256:3eda17d977654c552bc46e7756bfaa4918242bcea4461a61cfb1028fde60fb1d",
+                  "size": 1290
+                },
+                {
+                  "digest": "sha256:ee9139c32c1c491bc0653b5390834cc7870031babdc27f55bb8011f9db32f91e",
                   "size": 1265
                 },
                 {
-                  "digest": "sha256:af0d8fac4b54cb98531e9988dbf086b93444c9bae4cf5216b21544f8349c7d63",
-                  "size": 43356156
+                  "digest": "sha256:8c6742be44ea63fe52e0571a55a1c2b898e1cc36af42056669a950f5f1c60c5e",
+                  "size": 1308
                 },
                 {
-                  "digest": "sha256:4336bad02f546bab7a1fe11464bae12a907fbed85034537331225e88ea481965",
+                  "digest": "sha256:78a3b2067651d5076ca86d8dc72c4d5fdbab3bbe1a5d34a4f5cbd7d1e089a61b",
                   "size": 1262
                 },
                 {
-                  "digest": "sha256:f41ab7c2de830e9ee22afb717954fa2ca535e5ae0c363a1702d301736af79207",
-                  "size": 1263
-                },
-                {
-                  "digest": "sha256:1f018685928ceb331fdc74065c0b77c942a21a10bf13ed366c414e3fcffb2684",
-                  "size": 1265
-                },
-                {
-                  "digest": "sha256:79dc007d62e8462313cf527532ca4197f946f4bcd90a02598c8c11c100ede125",
-                  "size": 1332
-                },
-                {
-                  "digest": "sha256:f154bca56e09b39f6f074ae2badb607550cbfcf6959727f2c3408eb6d60a78c6",
-                  "size": 1266
-                },
-                {
-                  "digest": "sha256:e16d773b740479fd6c8a2c9f30ce11d52ad7f5584944894ef1df8e0a8d978c71",
-                  "size": 894497090
+                  "digest": "sha256:afaa0cf733bbf0f56db97f47c2740231c9f99d7656a0032313ea07650747bc3d",
+                  "size": 894809857
                 },
                 {
                   "digest": "sha256:0938cf51b672b81c9804d1d5f0c57031c931f41b279270e84820c63642d6a3bd",
